@@ -1,0 +1,531 @@
+[
+  {
+    "slug": "alpha-1-corner-kothi-4bhk",
+    "title": "Corner Kothi on 300 Sq.Yd",
+    "category": "independent-house",
+    "categoryLabel": "Independent House",
+    "purpose": "buy",
+    "price": 37500000,
+    "status": "ready-to-move",
+    "featured": true,
+    "locality": "Alpha 1",
+    "localitySlug": "alpha-1",
+    "address": "P-Block, Alpha 1, Greater Noida",
+    "mapQuery": "Alpha+1+Greater+Noida",
+    "areaValue": 4200,
+    "areaUnit": "sq.ft",
+    "plotValue": 300,
+    "plotUnit": "sq.yd",
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "facing": "East",
+    "floors": 3,
+    "possession": "Immediate",
+    "furnishing": "Semi-Furnished",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "A rare east-facing corner plot in the city's founding sector.",
+    "description": "An exceptional corner kothi in the heart of Alpha 1, walking distance from the metro and Alpha Commercial Belt. Built across three levels with double-height living, a landscaped front lawn and a stilt for three cars, it is the kind of settled, generously-proportioned family home that rarely comes to market in this sector.",
+    "highlights": [
+      "Corner plot, two open sides",
+      "300m to Alpha 1 metro",
+      "Vaastu-compliant east entry"
+    ],
+    "features": [
+      "Double-height living room",
+      "Modular Italian kitchen",
+      "Master suite with walk-in wardrobe",
+      "Landscaped front lawn",
+      "Stilt parking for 3 cars",
+      "Power backup & inverter"
+    ],
+    "amenities": [
+      "Gated block",
+      "24�7 water",
+      "Nearby park",
+      "Metro walkable"
+    ]
+  },
+  {
+    "slug": "delta-1-golf-facing-villa",
+    "title": "Golf-Facing Signature Villa",
+    "category": "villa",
+    "categoryLabel": "Villa",
+    "purpose": "buy",
+    "price": 66000000,
+    "status": "ready-to-move",
+    "featured": true,
+    "locality": "Delta 1",
+    "localitySlug": "delta-1",
+    "address": "Golf Green Avenue, Delta 1, Greater Noida",
+    "mapQuery": "Delta+1+Greater+Noida",
+    "areaValue": 5600,
+    "areaUnit": "sq.ft",
+    "plotValue": 450,
+    "plotUnit": "sq.yd",
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "facing": "North-East",
+    "floors": 3,
+    "possession": "Immediate",
+    "furnishing": "Furnished",
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "Wake up to the greens — a fully-furnished villa on the golf course.",
+    "description": "Set directly against the Greater Noida golf course with its own metro station moments away, this five-bedroom villa is an address in the truest sense. Floor-to-ceiling glazing frames the fairway, a private lift connects all levels, and the terrace garden is built for evenings that run long.",
+    "highlights": [
+      "Uninterrupted golf views",
+      "Private lift",
+      "Delta 1 metro nearby"
+    ],
+    "features": [
+      "Floor-to-ceiling glazing",
+      "Home automation",
+      "Private passenger lift",
+      "Terrace garden & bar",
+      "Home theatre",
+      "4-car covered parking"
+    ],
+    "amenities": [
+      "Golf frontage",
+      "Gated avenue",
+      "Power backup",
+      "CCTV & security"
+    ]
+  },
+  {
+    "slug": "gamma-1-designer-builder-floor-3bhk",
+    "title": "Designer Builder Floor · 3BHK",
+    "category": "builder-floor",
+    "categoryLabel": "Builder Floor",
+    "purpose": "buy",
+    "price": 11500000,
+    "status": "ready-to-move",
+    "featured": true,
+    "locality": "Gamma 1",
+    "localitySlug": "gamma-1",
+    "address": "Gamma 1, near Ansal Plaza, Greater Noida",
+    "mapQuery": "Gamma+1+Greater+Noida",
+    "areaValue": 1750,
+    "areaUnit": "sq.ft",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "facing": "West",
+    "floors": 1,
+    "possession": "Immediate",
+    "furnishing": "Semi-Furnished",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "Turn-key luxury a short walk from Pari Chowk and the metro.",
+    "description": "A beautifully finished independent builder floor in coveted Gamma 1, with a private entrance, stilt parking and a rooftop rights option. Ideal for a young family or a premium rental — Ansal Plaza, cafés and the metro are all within a comfortable walk.",
+    "highlights": [
+      "Private floor & entry",
+      "Walk to Ansal Plaza",
+      "Excellent rental potential"
+    ],
+    "features": [
+      "Imported vitrified flooring",
+      "Modular kitchen with chimney",
+      "Reserved covered parking",
+      "Video door phone",
+      "Piped gas ready",
+      "Lift-ready structure"
+    ],
+    "amenities": [
+      "Gated locality",
+      "24×7 water",
+      "Metro nearby",
+      "Market walkable"
+    ]
+  },
+  {
+    "slug": "sector-36-residential-plot-200",
+    "title": "Residential Plot · 200 Sq.Yd",
+    "category": "plot",
+    "categoryLabel": "Residential Plot",
+    "purpose": "invest",
+    "price": 19000000,
+    "pricePerLabel": "≈ ₹95,000 / sq.yd",
+    "status": "resale",
+    "featured": true,
+    "locality": "Sector 36",
+    "localitySlug": "sector-36",
+    "address": "Sector 36, Greater Noida",
+    "mapQuery": "Sector+36+Greater+Noida",
+    "areaValue": 200,
+    "areaUnit": "sq.yd",
+    "plotValue": 200,
+    "plotUnit": "sq.yd",
+    "facing": "North",
+    "possession": "Immediate (clear title)",
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "Build to your own brief in one of the city's best plotted sectors.",
+    "description": "A clean, north-facing 200 sq.yd freehold plot in the sought-after Sector 36, ready for immediate construction. GNIDA-planned, with wide internal roads, underground utilities and a park nearby — a blue-chip canvas for a custom home or a patient land investment.",
+    "highlights": [
+      "Freehold, clear title",
+      "North-facing",
+      "Park-adjacent block"
+    ],
+    "features": [
+      "GNIDA-approved layout",
+      "Wide 24m internal road",
+      "Underground water & sewage",
+      "Corner of green belt",
+      "Loan-eligible",
+      "Ready for construction"
+    ]
+  },
+  {
+    "slug": "swarna-nagari-luxury-kothi",
+    "title": "Grand Kothi on 500 Sq.Yd",
+    "category": "independent-house",
+    "categoryLabel": "Independent House",
+    "purpose": "buy",
+    "price": 72500000,
+    "status": "ready-to-move",
+    "featured": true,
+    "locality": "Swarna Nagari",
+    "localitySlug": "swarna-nagari",
+    "address": "Swarna Nagari, Greater Noida",
+    "mapQuery": "Swarna+Nagari+Greater+Noida",
+    "areaValue": 6800,
+    "areaUnit": "sq.ft",
+    "plotValue": 500,
+    "plotUnit": "sq.yd",
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "facing": "East",
+    "floors": 3,
+    "possession": "Immediate",
+    "furnishing": "Semi-Furnished",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "A marquee address in Greater Noida's most prestigious colony.",
+    "description": "Commanding a full 500 sq.yd in Swarna Nagari, this five-bedroom kothi is built for entertaining and legacy alike — a grand foyer, formal and family living, a temple room, staff quarters and a manicured lawn. An address that speaks before you do.",
+    "highlights": [
+      "500 sq.yd trophy plot",
+      "Prestige colony",
+      "Legacy-grade construction"
+    ],
+    "features": [
+      "Triple-height foyer",
+      "Two living + formal dining",
+      "Pooja room & staff quarter",
+      "Italian marble flooring",
+      "Landscaped lawn & driveway",
+      "6-car parking"
+    ],
+    "amenities": [
+      "Wide green avenues",
+      "Low density",
+      "24×7 security",
+      "Golf course nearby"
+    ]
+  },
+  {
+    "slug": "ecotech-industrial-plot",
+    "title": "Industrial Plot · 1000 Sq.M",
+    "category": "industrial-land",
+    "categoryLabel": "Industrial Land",
+    "purpose": "invest",
+    "price": 45000000,
+    "pricePerLabel": "≈ ₹45,000 / sq.m",
+    "status": "resale",
+    "locality": "Sigma 1",
+    "localitySlug": "sigma-1",
+    "address": "Ecotech Industrial Area, Greater Noida",
+    "mapQuery": "Ecotech+Greater+Noida",
+    "areaValue": 1000,
+    "areaUnit": "sq.m",
+    "plotValue": 1000,
+    "plotUnit": "sq.m",
+    "possession": "Immediate",
+    "image": "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "Plug into Greater Noida's manufacturing corridor.",
+    "description": "A 1000 sq.m industrial plot in an established Ecotech belt, with wide approach roads, three-phase power and quick access to the expressway and the upcoming Jewar (Noida International) Airport freight ecosystem. Suited to manufacturing, assembly or a built-to-suit warehouse.",
+    "highlights": [
+      "Near expressway & Jewar Airport",
+      "Three-phase power",
+      "Wide approach road"
+    ],
+    "features": [
+      "Industrial-use clearance",
+      "3-phase power connection",
+      "Water & drainage",
+      "Freight-friendly access",
+      "Ready to develop",
+      "Investor / end-use ready"
+    ]
+  },
+  {
+    "slug": "yamuna-expressway-agri-land",
+    "title": "Agricultural Land · 2 Bigha",
+    "category": "agricultural-land",
+    "categoryLabel": "Agricultural Land",
+    "purpose": "invest",
+    "price": 28000000,
+    "pricePerLabel": "per 2 bigha",
+    "status": "resale",
+    "locality": "Pari Chowk Belt",
+    "localitySlug": "pari-chowk-belt",
+    "address": "Off Yamuna Expressway, Greater Noida",
+    "mapQuery": "Yamuna+Expressway+Greater+Noida",
+    "areaValue": 2,
+    "areaUnit": "bigha",
+    "plotValue": 2,
+    "plotUnit": "bigha",
+    "possession": "Immediate",
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "Fertile land on the Airport-Expressway growth axis.",
+    "description": "Two bigha of clear-title agricultural land along the Yamuna Expressway corridor — the fastest-appreciating axis in the region thanks to the Noida International Airport, Film City and the Medical Device Park. Cultivable today, with strong long-term conversion and investment upside.",
+    "highlights": [
+      "Yamuna Expressway corridor",
+      "Airport-driven upside",
+      "Clear title"
+    ],
+    "features": [
+      "Irrigated, cultivable land",
+      "Road-touch access",
+      "Near Film City & Airport",
+      "Clean revenue records",
+      "Investment / farmhouse potential",
+      "Long-term appreciation"
+    ]
+  },
+  {
+    "slug": "alpha-commercial-belt-shop",
+    "title": "High-Street Retail Shop",
+    "category": "commercial",
+    "categoryLabel": "Commercial",
+    "purpose": "invest",
+    "price": 21000000,
+    "status": "ready-to-move",
+    "locality": "Alpha 1",
+    "localitySlug": "alpha-1",
+    "address": "Alpha Commercial Belt, Greater Noida",
+    "mapQuery": "Alpha+Commercial+Belt+Greater+Noida",
+    "areaValue": 450,
+    "areaUnit": "sq.ft",
+    "facing": "North",
+    "possession": "Immediate",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "A leased-income shop in the city's busiest local market.",
+    "description": "A ground-floor retail unit on the Alpha Commercial Belt — the most footfall-rich market in Greater Noida — currently tenanted with a reputable brand. A clean, hands-off rental-income asset in a location where retail vacancy is famously low.",
+    "highlights": [
+      "Prime market frontage",
+      "Currently leased",
+      "High footfall belt"
+    ],
+    "features": [
+      "Ground-floor unit",
+      "Existing brand tenant",
+      "Assured rental income",
+      "Metro & parking nearby",
+      "High resale liquidity",
+      "Freehold title"
+    ]
+  },
+  {
+    "slug": "kasna-warehouse-shed",
+    "title": "Warehouse Shed · 20,000 Sq.Ft",
+    "category": "warehouse",
+    "categoryLabel": "Warehouse",
+    "purpose": "rent",
+    "price": 900000,
+    "priceLabel": "₹9 Lakh / month",
+    "status": "ready-to-move",
+    "locality": "Sigma 2",
+    "localitySlug": "sigma-2",
+    "address": "Kasna Industrial Belt, Greater Noida",
+    "mapQuery": "Kasna+Greater+Noida",
+    "areaValue": 20000,
+    "areaUnit": "sq.ft",
+    "possession": "Immediate",
+    "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "Grade-A logistics space on the airport freight corridor.",
+    "description": "A 20,000 sq.ft clear-span warehouse shed in the Kasna industrial belt with a 12m eave height, dock levellers and heavy-vehicle turning radius. Purpose-built for e-commerce fulfilment and 3PL logistics, minutes from the expressway and the Jewar Airport corridor.",
+    "highlights": [
+      "12m eave height",
+      "Dock levellers",
+      "Expressway & airport access"
+    ],
+    "features": [
+      "Clear-span steel structure",
+      "Dock-height loading",
+      "Heavy-vehicle access",
+      "3-phase power",
+      "Office & mezzanine",
+      "24×7 operations ready"
+    ]
+  },
+  {
+    "slug": "yamuna-farmhouse-1-acre",
+    "title": "Weekend Farmhouse · 1 Acre",
+    "category": "farmhouse",
+    "categoryLabel": "Farmhouse",
+    "purpose": "buy",
+    "price": 42000000,
+    "status": "ready-to-move",
+    "featured": true,
+    "locality": "Pari Chowk Belt",
+    "localitySlug": "pari-chowk-belt",
+    "address": "Yamuna Expressway Green Belt, Greater Noida",
+    "mapQuery": "Yamuna+Expressway+Greater+Noida",
+    "areaValue": 3800,
+    "areaUnit": "sq.ft",
+    "plotValue": 1,
+    "plotUnit": "acre",
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "facing": "East",
+    "possession": "Immediate",
+    "furnishing": "Furnished",
+    "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "An hour from the city, a world away — your private green estate.",
+    "description": "A one-acre furnished farmhouse on the Yamuna Expressway green belt: a three-bedroom villa, swimming pool, orchard, lawns and a party barn. The perfect weekend retreat and a shrewd hold on the airport corridor, with strong events and short-stay rental demand.",
+    "highlights": [
+      "Full one-acre estate",
+      "Pool & orchard",
+      "Airport-corridor upside"
+    ],
+    "features": [
+      "Furnished 3BHK villa",
+      "Swimming pool",
+      "Landscaped lawns & orchard",
+      "Party barn / gazebo",
+      "Borewell & power backup",
+      "Boundary wall & gate"
+    ],
+    "amenities": [
+      "Green belt",
+      "Event-ready",
+      "Weekend-rental potential"
+    ]
+  },
+  {
+    "slug": "knowledge-park-institutional-land",
+    "title": "Institutional Land Parcel",
+    "category": "institutional-land",
+    "categoryLabel": "Institutional Land",
+    "purpose": "invest",
+    "price": 180000000,
+    "priceLabel": "On Request",
+    "status": "resale",
+    "locality": "Knowledge Park Residential",
+    "localitySlug": "knowledge-park-residential",
+    "address": "Knowledge Park, Greater Noida",
+    "mapQuery": "Knowledge+Park+Greater+Noida",
+    "areaValue": 6000,
+    "areaUnit": "sq.m",
+    "plotValue": 6000,
+    "plotUnit": "sq.m",
+    "possession": "On clearance",
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "A rare institutional parcel in India's largest education hub.",
+    "description": "A 6,000 sq.m institutional-use land parcel in Knowledge Park, surrounded by major universities and student housing. Ideally suited to an educational institute, skilling centre, or a purpose-built student-accommodation development in one of the country's densest academic clusters.",
+    "highlights": [
+      "Institutional-use zoning",
+      "University cluster",
+      "Metro-connected"
+    ],
+    "features": [
+      "Institutional land use",
+      "Amid major universities",
+      "Aqua Line metro nearby",
+      "Large developable frontage",
+      "Strong student catchment",
+      "Advisory & approvals support"
+    ]
+  },
+  {
+    "slug": "omega-1-independent-house-3bhk",
+    "title": "Independent House · 3BHK",
+    "category": "independent-house",
+    "categoryLabel": "Independent House",
+    "purpose": "buy",
+    "price": 24500000,
+    "status": "ready-to-move",
+    "locality": "Omega 1",
+    "localitySlug": "omega-1",
+    "address": "Omega 1, Greater Noida",
+    "mapQuery": "Omega+1+Greater+Noida",
+    "areaValue": 2400,
+    "areaUnit": "sq.ft",
+    "plotValue": 162,
+    "plotUnit": "sq.yd",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "facing": "South-East",
+    "floors": 2,
+    "possession": "Immediate",
+    "furnishing": "Unfurnished",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop"
+    ],
+    "tagline": "A comfortable family home in a leafy, community-rich sector.",
+    "description": "A well-built independent house on 162 sq.yd in family-friendly Omega 1, with two self-sufficient floors, a front garden and covered parking — close to gated-society amenities, parks and the Jagat Farm market. A sensible, move-in-ready home at a fair price.",
+    "highlights": [
+      "Two independent floors",
+      "Front garden",
+      "Community-rich sector"
+    ],
+    "features": [
+      "Two-floor layout",
+      "Front garden & car porch",
+      "Modular kitchen",
+      "Ample natural light",
+      "Water softener & backup",
+      "Park nearby"
+    ],
+    "amenities": [
+      "Gated locality",
+      "Parks",
+      "Market walkable"
+    ]
+  }
+]

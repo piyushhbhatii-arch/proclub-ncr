@@ -1,0 +1,25 @@
+
+> proclub-ncr@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.89:3000
+✓ Ready in 914ms
+
+○ Compiling / ...
+ GET / 200 in 4.9s (next.js: 3.3s, application-code: 1575ms)
+ GET / 200 in 5.6s (next.js: 4.1s, application-code: 1530ms)
+ GET /properties 200 in 967ms (next.js: 729ms, application-code: 238ms)
+ GET /areas/alpha-1 200 in 2.0s (next.js: 1645ms, application-code: 356ms)
+ GET /properties/delta-1-golf-facing-villa 200 in 2.2s (next.js: 1884ms, application-code: 333ms)
+ GET /search 200 in 513ms (next.js: 455ms, application-code: 58ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET / 200 in 158ms (next.js: 8ms, application-code: 150ms)
+ GET / 200 in 298ms (next.js: 8ms, application-code: 290ms)
+ POST /api/admin/login 200 in 424ms (next.js: 404ms, application-code: 20ms)
+ GET /api/admin/properties 200 in 1165ms (next.js: 1142ms, application-code: 23ms)
+ GET /api/admin/testimonials 401 in 33ms (next.js: 12ms, application-code: 22ms)
+ GET /areas 200 in 633ms (next.js: 475ms, application-code: 159ms)
+ GET /contact 200 in 727ms (next.js: 645ms, application-code: 82ms)
+ GET /contact 200 in 46ms (next.js: 7ms, application-code: 39ms)

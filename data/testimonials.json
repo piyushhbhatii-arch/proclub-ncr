@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Rajeev & Sunita Malhotra",
+    "role": "End-user family",
+    "location": "Alpha 1, Greater Noida",
+    "quote": "We had been circling Alpha 1 for two years. Pro Club showed us a corner kothi that wasn't even listed anywhere and walked us through every paper. We moved in without a single surprise.",
+    "rating": 5,
+    "initials": "RM"
+  },
+  {
+    "name": "Dr. Ananya Sharma",
+    "role": "NRI investor (London)",
+    "location": "Delta 1, Greater Noida",
+    "quote": "Buying from abroad is nerve-wracking. Their video walkthroughs, honest pricing and title diligence made it feel like I had family on the ground. The golf-facing villa has already appreciated.",
+    "rating": 5,
+    "initials": "AS"
+  },
+  {
+    "name": "Imran Qureshi",
+    "role": "Business owner",
+    "location": "Ecotech, Greater Noida",
+    "quote": "I needed an industrial plot near the airport corridor, fast. They understood the freight logistics better than my own consultant and negotiated hard on my behalf. Genuinely rare.",
+    "rating": 5,
+    "initials": "IQ"
+  },
+  {
+    "name": "Priya Nair",
+    "role": "First-time buyer",
+    "location": "Gamma 1, Greater Noida",
+    "quote": "As a first-timer I expected to be pushed. Instead I got patience, a realistic budget conversation and a builder floor I love. They even sorted my home loan paperwork.",
+    "rating": 5,
+    "initials": "PN"
+  },
+  {
+    "name": "Colonel V. Menon (Retd.)",
+    "role": "End-user family",
+    "location": "Swarna Nagari, Greater Noida",
+    "quote": "Precision and honesty — two things I don't compromise on. The Pro Club team matched both. Our home in Swarna Nagari is everything we were promised, and more.",
+    "rating": 5,
+    "initials": "VM"
+  },
+  {
+    "name": "Neha & Arjun Kapoor",
+    "role": "Investors",
+    "location": "Sector 36, Greater Noida",
+    "quote": "They talked us out of an overpriced plot and into a better one two sectors away. Advisors who protect your money instead of just closing a deal — that earns loyalty.",
+    "rating": 5,
+    "initials": "NK"
+  }
+]

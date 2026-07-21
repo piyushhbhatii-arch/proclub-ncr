@@ -1,0 +1,1094 @@
+[
+  {
+    "name": "Alpha 1",
+    "group": "greek",
+    "headline": "The founding address of Greater Noida — kothis, greenery and a metro at the doorstep.",
+    "overview": "Alpha 1 is where Greater Noida began, and it still sets the tone for the city. Wide, tree-lined avenues front a mix of independent kothis and premium builder floors, with the Alpha 1 Aqua Line metro station and a large central commercial belt keeping daily life effortless. It is a favourite of established families and end-users who want space without leaving the grid.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Kothis",
+      "Plots"
+    ],
+    "priceBand": "₹1.8 Cr – ₹6.5 Cr",
+    "investmentPotential": "Prime",
+    "investmentNote": "Mature, fully-occupied sector with strong rental demand from students and professionals. Resale kothis on 200–500 sq.yd plots are the headline asset.",
+    "lifestyle": "Morning walks in Alpha Central Park, a self-sufficient commercial market, and a genuinely settled, low-rise neighbourhood feel.",
+    "schools": [
+      "Delhi Public School, Greater Noida",
+      "Somerville School",
+      "Ryan International School"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Yatharth Super Speciality Hospital"
+    ],
+    "metro": "Alpha 1 metro station (Aqua Line) inside the sector.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk (2 min)",
+      "Yamuna Expressway",
+      "Noida–Greater Noida Expressway"
+    ],
+    "landmarks": [
+      "Alpha Commercial Belt",
+      "GNIDA Office",
+      "Pari Chowk",
+      "P3 / P4 Golf-facing greens"
+    ],
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Alpha+1+Greater+Noida",
+    "featured": true,
+    "slug": "alpha-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Alpha 2",
+    "group": "greek",
+    "headline": "Quiet residential streets moments from Pari Chowk and Knowledge Park.",
+    "overview": "Alpha 2 pairs the connectivity of its famous neighbour with a calmer, more purely residential character. Independent houses and builder floors sit on planned plots, popular with families who work across Knowledge Park's universities and the corporate offices along the expressway.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.6 Cr – ₹4.8 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Steady appreciation backed by university-driven rental demand. Builder floors here offer one of the better rental yields in the Greek belt.",
+    "lifestyle": "Neighbourhood parks, easy market access and a student-and-professional community.",
+    "schools": [
+      "DPS Greater Noida",
+      "The Khaitan School",
+      "Father Agnel School"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS, Kasna"
+    ],
+    "metro": "Alpha 1 & Pari Chowk metro stations within 1–2 km.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk",
+      "Knowledge Park",
+      "Expressway access"
+    ],
+    "landmarks": [
+      "Pari Chowk",
+      "Knowledge Park II",
+      "Gautam Buddha University"
+    ],
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Alpha+2+Greater+Noida",
+    "slug": "alpha-2",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Beta 1",
+    "group": "greek",
+    "headline": "A bustling, self-contained sector with one of the city's best local markets.",
+    "overview": "Beta 1 is prized for its vibrant commercial core — the Beta 1 market is among Greater Noida's most complete — wrapped around comfortable residential blocks of independent houses and builder floors. It suits buyers who want everything (groceries, banks, clinics, dining) within a five-minute radius.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots",
+      "Commercial"
+    ],
+    "priceBand": "₹1.7 Cr – ₹5.2 Cr",
+    "investmentPotential": "Prime",
+    "investmentNote": "Dual residential-plus-commercial demand makes Beta 1 resilient. Shop-cum-office units on the market road command premium rents.",
+    "lifestyle": "The city's most convenient market, temples, parks and a lived-in, always-on energy.",
+    "schools": [
+      "Somerville School",
+      "DPS Greater Noida",
+      "Ryan International"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Navin Hospital"
+    ],
+    "metro": "Pari Chowk & Alpha 1 stations within a short drive.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk",
+      "Surajpur",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Beta 1 Market",
+      "Rampur Jagir",
+      "Surajpur Wetland nearby"
+    ],
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Beta+1+Greater+Noida",
+    "featured": true,
+    "slug": "beta-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Beta 2",
+    "group": "greek",
+    "headline": "Spacious plots and a green, unhurried setting for growing families.",
+    "overview": "Beta 2 offers larger residential plots and a quieter grid than Beta 1, making it a preferred choice for families building their own independent homes. Generous setbacks, mature trees and proximity to schools define the sector.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Plots",
+      "Builder Floors"
+    ],
+    "priceBand": "₹1.5 Cr – ₹4.5 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "End-user driven with limited fresh supply of large plots — good for long-hold, self-use buyers and custom villa builders.",
+    "lifestyle": "Sector parks, calm streets and a build-your-own-home culture.",
+    "schools": [
+      "The Khaitan School",
+      "DPS Greater Noida",
+      "Cambridge School"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS"
+    ],
+    "metro": "Pari Chowk metro within 2–3 km.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk",
+      "Knowledge Park",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Beta 2 Central Park",
+      "Knowledge Park III"
+    ],
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Beta+2+Greater+Noida",
+    "slug": "beta-2",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Gamma 1",
+    "group": "greek",
+    "headline": "Elegant kothis near Pari Chowk with sought-after builder floors.",
+    "overview": "Gamma 1 is one of the most desirable independent-house pockets in Greater Noida — planned blocks of kothis and boutique builder floors, walkable to Pari Chowk, Ansal Plaza and the metro. It draws professionals and NRI families who value address and convenience in equal measure.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Kothis"
+    ],
+    "priceBand": "₹1.9 Cr – ₹6 Cr",
+    "investmentPotential": "Prime",
+    "investmentNote": "Consistently strong resale, low vacancy, and premium builder-floor demand from double-income households.",
+    "lifestyle": "Cafés and retail at Ansal Plaza, landscaped parks and a polished residential feel.",
+    "schools": [
+      "DPS Greater Noida",
+      "Somerville School",
+      "GD Goenka"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Yatharth Hospital"
+    ],
+    "metro": "Pari Chowk metro station adjacent.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk",
+      "Ansal Plaza",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Ansal Plaza Greater Noida",
+      "Pari Chowk",
+      "Gamma Central Park"
+    ],
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Gamma+1+Greater+Noida",
+    "featured": true,
+    "slug": "gamma-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Gamma 2",
+    "group": "greek",
+    "headline": "Institutional-belt convenience with comfortable independent homes.",
+    "overview": "Bordering Knowledge Park's institutions, Gamma 2 blends residential calm with academic energy. Independent houses and builder floors here enjoy strong, year-round rental demand and quick access to the expressway.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.5 Cr – ₹4.2 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "University-anchored rental market keeps yields healthy; a reliable pick for investors seeking cash flow.",
+    "lifestyle": "Green sector roads, student cafés nearby and a lively, youthful mix.",
+    "schools": [
+      "Ryan International",
+      "DPS Greater Noida",
+      "The Manthan School"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS"
+    ],
+    "metro": "Knowledge Park II & Pari Chowk stations close by.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Knowledge Park",
+      "Pari Chowk",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Knowledge Park",
+      "Gautam Buddha University",
+      "Gamma 2 Market"
+    ],
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Gamma+2+Greater+Noida",
+    "slug": "gamma-2",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Delta 1",
+    "group": "greek",
+    "headline": "A metro-station sector with premium plots and a golf-course address.",
+    "overview": "Delta 1 carries its own Aqua Line metro station and a reputation for larger, premium plots — several backing the Greater Noida golf greens. It is a favourite of senior professionals and investors who want a landmark location with genuine breathing room.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Plots",
+      "Villas",
+      "Builder Floors"
+    ],
+    "priceBand": "₹2.1 Cr – ₹7.5 Cr",
+    "investmentPotential": "Blue-chip",
+    "investmentNote": "Metro-on-site plus golf-facing plots put Delta 1 among the strongest long-term capital-appreciation bets in the city.",
+    "lifestyle": "Golf-course views, wide boulevards and a distinctly upscale, quiet address.",
+    "schools": [
+      "DPS Greater Noida",
+      "GD Goenka",
+      "Lotus Valley International"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Fortis (Noida)"
+    ],
+    "metro": "Delta 1 metro station (Aqua Line) inside the sector.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Golf Course",
+      "Expressway",
+      "Pari Chowk"
+    ],
+    "landmarks": [
+      "Greater Noida Golf Course",
+      "Delta Central Park",
+      "GNIDA Office"
+    ],
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Delta+1+Greater+Noida",
+    "featured": true,
+    "slug": "delta-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Delta 2",
+    "group": "greek",
+    "headline": "Well-planned independent homes beside the golf greens.",
+    "overview": "Delta 2 continues the premium Delta character with orderly plotted development and easy golf-course access. Independent houses and builder floors here appeal to families wanting a calm, green, well-serviced sector.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.9 Cr – ₹5.5 Cr",
+    "investmentPotential": "Prime",
+    "investmentNote": "Rides Delta 1's premium halo with slightly more accessible pricing — strong end-user demand.",
+    "lifestyle": "Golf-side greenery, quiet roads and settled neighbours.",
+    "schools": [
+      "GD Goenka",
+      "DPS Greater Noida",
+      "Lotus Valley"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Yatharth Hospital"
+    ],
+    "metro": "Delta 1 metro station within walking distance.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Golf Course",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Greater Noida Golf Course",
+      "Delta Central Park"
+    ],
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Delta+2+Greater+Noida",
+    "slug": "delta-2",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Delta 3",
+    "group": "greek",
+    "headline": "Value-rich plots in a fast-maturing premium pocket.",
+    "overview": "Delta 3 rounds out the Delta blocks with a good supply of residential plots and independent houses at relatively accessible entry points, while inheriting the connectivity and green infrastructure of its neighbours.",
+    "propertyTypes": [
+      "Plots",
+      "Independent Houses",
+      "Builder Floors"
+    ],
+    "priceBand": "₹1.5 Cr – ₹4.6 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "A sensible entry into the Delta belt for buyers who want appreciation headroom.",
+    "lifestyle": "Emerging premium feel with parks and quick expressway hops.",
+    "schools": [
+      "DPS Greater Noida",
+      "GD Goenka",
+      "Ryan International"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS"
+    ],
+    "metro": "Delta 1 metro station nearby.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Golf Course",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Delta Central Park",
+      "Golf Course"
+    ],
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Delta+3+Greater+Noida",
+    "slug": "delta-3",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Omega 1",
+    "group": "greek",
+    "headline": "Gated societies and independent homes in a leafy, family-first sector.",
+    "overview": "Omega 1 is known for its blend of plotted independent houses and well-run gated societies, mature landscaping and a strong sense of community. It is a comfortable, established choice for families relocating to Greater Noida.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots",
+      "Society Flats"
+    ],
+    "priceBand": "₹1.4 Cr – ₹4.4 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Balanced end-user and rental demand; gated-society proximity supports resale confidence.",
+    "lifestyle": "Community parks, temples and a friendly, settled neighbourhood.",
+    "schools": [
+      "Ryan International",
+      "DPS Greater Noida",
+      "Cambridge School"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Navin Hospital"
+    ],
+    "metro": "Pari Chowk & Alpha 1 stations within reach.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk",
+      "Surajpur",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Omega Central Park",
+      "Surajpur",
+      "Jagat Farm nearby"
+    ],
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Omega+1+Greater+Noida",
+    "slug": "omega-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Omega 2",
+    "group": "greek",
+    "headline": "Peaceful plotted living with excellent day-to-day convenience.",
+    "overview": "Omega 2 offers a quiet, plotted-development lifestyle with quick access to Jagat Farm's markets and the wider Omega commercial belt. Independent houses dominate, favoured by families building for the long term.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Plots",
+      "Builder Floors"
+    ],
+    "priceBand": "₹1.3 Cr – ₹4 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Reliable self-use sector with steady appreciation and easy resale.",
+    "lifestyle": "Jagat Farm shopping, parks and a calm residential rhythm.",
+    "schools": [
+      "DPS Greater Noida",
+      "Ryan International",
+      "The Manthan School"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS"
+    ],
+    "metro": "Pari Chowk metro within a short drive.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Jagat Farm",
+      "Pari Chowk",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Jagat Farm Market",
+      "Omega Central Park"
+    ],
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Omega+2+Greater+Noida",
+    "slug": "omega-2",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Sigma 1",
+    "group": "greek",
+    "headline": "Compact, well-connected sector with practical independent homes.",
+    "overview": "Sigma 1 is a neat, walkable sector of independent houses and builder floors, well liked for its balance of price, space and access to the Surajpur–Kasna belt and industrial workplaces.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.2 Cr – ₹3.8 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Affordability plus proximity to industrial employment underpins dependable rental demand.",
+    "lifestyle": "Local markets, parks and an easy commute to work hubs.",
+    "schools": [
+      "Ryan International",
+      "DPS Greater Noida",
+      "Cambridge School"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "GIMS"
+    ],
+    "metro": "Pari Chowk metro within reach.",
+    "connectivity": [
+      "Surajpur",
+      "Kasna",
+      "Pari Chowk",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Surajpur Wetland",
+      "Sigma Market"
+    ],
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Sigma+1+Greater+Noida",
+    "slug": "sigma-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Sigma 2",
+    "group": "greek",
+    "headline": "Value independent homes with quick access to the industrial belt.",
+    "overview": "Sigma 2 continues the practical, value-driven Sigma character, popular with business owners and professionals working across Greater Noida's industrial and institutional zones.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Plots",
+      "Builder Floors"
+    ],
+    "priceBand": "₹1.1 Cr – ₹3.5 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Entry-friendly pricing with steady end-user absorption.",
+    "lifestyle": "Neighbourhood parks and a straightforward, connected daily life.",
+    "schools": [
+      "DPS Greater Noida",
+      "Ryan International",
+      "Father Agnel"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS"
+    ],
+    "metro": "Pari Chowk metro within a short drive.",
+    "connectivity": [
+      "Surajpur",
+      "Kasna",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Sigma Market",
+      "Surajpur"
+    ],
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Sigma+2+Greater+Noida",
+    "slug": "sigma-2",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Chi 1",
+    "group": "greek",
+    "headline": "Newer plotted pocket with room to grow — near expressway and sports city.",
+    "overview": "Part of the newer Greek blocks, Chi 1 offers modern plotted development and independent houses with strong upside, benefiting from proximity to the expressway and the emerging Sports City corridor.",
+    "propertyTypes": [
+      "Plots",
+      "Independent Houses",
+      "Builder Floors"
+    ],
+    "priceBand": "₹1.2 Cr – ₹3.9 Cr",
+    "investmentPotential": "Emerging",
+    "investmentNote": "Lower entry with meaningful appreciation runway as the corridor matures.",
+    "lifestyle": "Newer infrastructure, wide roads and a clean-slate feel.",
+    "schools": [
+      "GD Goenka",
+      "DPS Greater Noida",
+      "Genesis Global School"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Yatharth Hospital"
+    ],
+    "metro": "Aqua Line stations within a short drive.",
+    "connectivity": [
+      "Noida–Greater Noida Expressway",
+      "Sports City",
+      "Pari Chowk"
+    ],
+    "landmarks": [
+      "Night Safari site",
+      "Sports City corridor"
+    ],
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Chi+1+Greater+Noida",
+    "slug": "chi-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Phi 1",
+    "group": "greek",
+    "headline": "Spacious, quiet plotted living on the city's growth edge.",
+    "overview": "Phi is among the greenest and most spacious of the Greek blocks, with generous plots and a serene setting that appeals to those building large independent homes away from the bustle, yet within the planned grid.",
+    "propertyTypes": [
+      "Plots",
+      "Independent Houses",
+      "Villas"
+    ],
+    "priceBand": "₹1.1 Cr – ₹3.6 Cr",
+    "investmentPotential": "Emerging",
+    "investmentNote": "Attractive for custom-home builders and patient investors seeking large plots at value.",
+    "lifestyle": "Open skies, low density and a peaceful, semi-suburban calm.",
+    "schools": [
+      "Genesis Global School",
+      "GD Goenka",
+      "DPS Greater Noida"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS"
+    ],
+    "metro": "Aqua Line stations within a short drive.",
+    "connectivity": [
+      "Expressway",
+      "Pari Chowk",
+      "Sports City"
+    ],
+    "landmarks": [
+      "Sports City corridor",
+      "Phi Central Park"
+    ],
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Phi+1+Greater+Noida",
+    "slug": "phi-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Mu 1",
+    "group": "greek",
+    "headline": "Established residential block with balanced pricing and access.",
+    "overview": "Mu 1 is a comfortable, well-settled sector of independent houses and builder floors, valued for its central location among the Greek blocks and easy reach to markets, schools and the expressway.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.3 Cr – ₹4 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Central location keeps demand steady across both end-users and tenants.",
+    "lifestyle": "Parks, markets and a settled family neighbourhood.",
+    "schools": [
+      "DPS Greater Noida",
+      "Ryan International",
+      "Somerville"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Navin Hospital"
+    ],
+    "metro": "Pari Chowk & Alpha 1 stations nearby.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Mu Central Park",
+      "Pari Chowk"
+    ],
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Mu+1+Greater+Noida",
+    "slug": "mu-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Zeta 1",
+    "group": "greek",
+    "headline": "Green, gated-society-rich sector with strong family appeal.",
+    "overview": "Zeta 1 combines independent houses with several established gated societies and expansive green belts, making it one of the more amenity-rich residential choices in the Greek grid.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Society Flats",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.4 Cr – ₹4.3 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Society-plus-plotted mix broadens the buyer pool and steadies resale.",
+    "lifestyle": "Large parks, gated-community amenities and a green outlook.",
+    "schools": [
+      "Ryan International",
+      "DPS Greater Noida",
+      "The Khaitan School"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "GIMS"
+    ],
+    "metro": "Pari Chowk metro within reach.",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk",
+      "Surajpur",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Zeta Central Park",
+      "Surajpur Wetland"
+    ],
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Zeta+1+Greater+Noida",
+    "slug": "zeta-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Eta 1",
+    "group": "greek",
+    "headline": "Quiet, spacious plots for bespoke independent homes.",
+    "overview": "Eta offers a calm, low-density plotted setting favoured by owners designing custom kothis, with the green infrastructure and planned roads that define Greater Noida's Greek blocks.",
+    "propertyTypes": [
+      "Plots",
+      "Independent Houses",
+      "Villas"
+    ],
+    "priceBand": "₹1.2 Cr – ₹3.8 Cr",
+    "investmentPotential": "Emerging",
+    "investmentNote": "Good plot availability at value; suited to build-and-hold buyers.",
+    "lifestyle": "Peaceful streets, open plots and a build-your-dream-home ethos.",
+    "schools": [
+      "DPS Greater Noida",
+      "GD Goenka",
+      "Genesis Global"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS"
+    ],
+    "metro": "Aqua Line stations within a short drive.",
+    "connectivity": [
+      "Pari Chowk",
+      "Expressway",
+      "Surajpur"
+    ],
+    "landmarks": [
+      "Eta Central Park",
+      "Surajpur"
+    ],
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Eta+1+Greater+Noida",
+    "slug": "eta-1",
+    "groupLabel": "Greek Sector"
+  },
+  {
+    "name": "Sector 36",
+    "group": "numbered",
+    "headline": "Sought-after plotted sector with premium independent houses.",
+    "overview": "Sector 36 is one of the most desirable numbered sectors, known for well-laid plots, wide internal roads and a strong stock of independent houses. Its central position and green surroundings make it a consistent favourite with families and investors.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Plots",
+      "Builder Floors"
+    ],
+    "priceBand": "₹1.6 Cr – ₹5 Cr",
+    "investmentPotential": "Prime",
+    "investmentNote": "Limited plot supply and steady demand keep values firm; a dependable long-term hold.",
+    "lifestyle": "Green sector roads, parks and a quiet, upscale residential feel.",
+    "schools": [
+      "DPS Greater Noida",
+      "Ryan International",
+      "Somerville"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Yatharth Hospital"
+    ],
+    "metro": "Aqua Line stations within a short drive.",
+    "connectivity": [
+      "Pari Chowk",
+      "Expressway",
+      "Surajpur"
+    ],
+    "landmarks": [
+      "Sector 36 Park",
+      "Surajpur"
+    ],
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Sector+36+Greater+Noida",
+    "featured": true,
+    "slug": "sector-36",
+    "groupLabel": "Numbered Sector"
+  },
+  {
+    "name": "Sector 37",
+    "group": "numbered",
+    "headline": "Prestigious, spacious plots in a well-established address.",
+    "overview": "Sector 37 is prized for large plots and premium independent houses in a mature, well-served setting. It attracts discerning end-users and investors looking for scale and a settled community.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Plots",
+      "Villas"
+    ],
+    "priceBand": "₹1.8 Cr – ₹5.8 Cr",
+    "investmentPotential": "Prime",
+    "investmentNote": "Large-plot scarcity supports premium pricing and healthy resale.",
+    "lifestyle": "Wide avenues, generous homes and an established, refined neighbourhood.",
+    "schools": [
+      "DPS Greater Noida",
+      "GD Goenka",
+      "Lotus Valley"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Fortis (Noida)"
+    ],
+    "metro": "Aqua Line stations within reach.",
+    "connectivity": [
+      "Pari Chowk",
+      "Expressway",
+      "Golf Course"
+    ],
+    "landmarks": [
+      "Sector 37 Park",
+      "Golf Course nearby"
+    ],
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Sector+37+Greater+Noida",
+    "slug": "sector-37",
+    "groupLabel": "Numbered Sector"
+  },
+  {
+    "name": "Sector 31",
+    "group": "numbered",
+    "headline": "Comfortable, connected sector with a healthy mix of homes.",
+    "overview": "Sector 31 offers a practical mix of independent houses and builder floors with good connectivity, appealing to families who want value without sacrificing access to markets and schools.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.3 Cr – ₹4 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Balanced demand and reasonable entry points make it a solid mid-market pick.",
+    "lifestyle": "Local markets, parks and easy commuting.",
+    "schools": [
+      "Ryan International",
+      "DPS Greater Noida",
+      "Cambridge School"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Navin Hospital"
+    ],
+    "metro": "Aqua Line stations within a short drive.",
+    "connectivity": [
+      "Pari Chowk",
+      "Expressway",
+      "Surajpur"
+    ],
+    "landmarks": [
+      "Sector 31 Market",
+      "Surajpur"
+    ],
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Sector+31+Greater+Noida",
+    "slug": "sector-31",
+    "groupLabel": "Numbered Sector"
+  },
+  {
+    "name": "Sector Pi (Pi 1 & Pi 2)",
+    "group": "numbered",
+    "headline": "Popular society-and-plot belt with excellent expressway access.",
+    "overview": "The Pi sectors blend gated societies with plotted independent houses and enjoy some of the quickest access to the Noida–Greater Noida Expressway, making them a favourite for professionals commuting to Noida and Delhi.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Society Flats",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.4 Cr – ₹4.5 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Expressway proximity and society amenities keep both rentals and resale active.",
+    "lifestyle": "Malls and multiplexes nearby, gated amenities and quick commutes.",
+    "schools": [
+      "DPS Greater Noida",
+      "GD Goenka",
+      "Ryan International"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Fortis (Noida)"
+    ],
+    "metro": "Aqua Line stations within reach.",
+    "connectivity": [
+      "Noida–Greater Noida Expressway",
+      "Pari Chowk",
+      "The Grand Venice Mall"
+    ],
+    "landmarks": [
+      "The Grand Venice Mall",
+      "Pi Central Park"
+    ],
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Pi+1+Greater+Noida",
+    "slug": "sector-pi-pi-1-pi-2",
+    "groupLabel": "Numbered Sector"
+  },
+  {
+    "name": "Swarna Nagari",
+    "group": "township",
+    "headline": "One of Greater Noida's most prestigious independent-house colonies.",
+    "overview": "Swarna Nagari is a landmark plotted colony known for large kothis, wide roads and a distinctly premium, low-density character. It is a first choice for affluent families and NRIs who want a marquee independent-house address.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Kothis",
+      "Villas",
+      "Plots"
+    ],
+    "priceBand": "₹2.2 Cr – ₹8 Cr",
+    "investmentPotential": "Blue-chip",
+    "investmentNote": "Trophy plots and marquee homes with limited supply — a genuine store-of-value address.",
+    "lifestyle": "Grand homes, green avenues and an exclusive, quiet community.",
+    "schools": [
+      "DPS Greater Noida",
+      "GD Goenka",
+      "Lotus Valley"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Fortis (Noida)"
+    ],
+    "metro": "Aqua Line stations within a short drive.",
+    "connectivity": [
+      "Pari Chowk",
+      "Expressway",
+      "Golf Course"
+    ],
+    "landmarks": [
+      "Golf Course",
+      "Pari Chowk"
+    ],
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Swarna+Nagari+Greater+Noida",
+    "featured": true,
+    "slug": "swarna-nagari",
+    "groupLabel": "Township"
+  },
+  {
+    "name": "NTPC Township",
+    "group": "township",
+    "headline": "A serene, tree-canopied institutional township near Sector 33.",
+    "overview": "The NTPC township sets the benchmark for green, planned institutional living in Greater Noida. Surrounding residential pockets benefit from its landscaping, order and reputation, appealing to buyers who value calm and greenery.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Builder Floors",
+      "Plots"
+    ],
+    "priceBand": "₹1.5 Cr – ₹4.4 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Green, low-density surroundings support premium end-user demand in adjoining sectors.",
+    "lifestyle": "Mature tree cover, quiet roads and an institutional sense of order.",
+    "schools": [
+      "DPS Greater Noida",
+      "Ryan International",
+      "Somerville"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Yatharth Hospital"
+    ],
+    "metro": "Aqua Line stations within a short drive.",
+    "connectivity": [
+      "Pari Chowk",
+      "Expressway",
+      "Surajpur"
+    ],
+    "landmarks": [
+      "NTPC Campus",
+      "Surajpur Wetland"
+    ],
+    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "NTPC+Township+Greater+Noida",
+    "slug": "ntpc-township",
+    "groupLabel": "Township"
+  },
+  {
+    "name": "NSG Society",
+    "group": "township",
+    "headline": "A secure, well-planned cooperative-society enclave.",
+    "overview": "The NSG society enclave is a quiet, secure, well-maintained residential pocket of independent houses and plots, valued for its orderly planning and strong community fabric.",
+    "propertyTypes": [
+      "Independent Houses",
+      "Plots",
+      "Builder Floors"
+    ],
+    "priceBand": "₹1.4 Cr – ₹4 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "Reputation for security and upkeep supports dependable resale.",
+    "lifestyle": "Safe, quiet streets and a close-knit community.",
+    "schools": [
+      "DPS Greater Noida",
+      "Ryan International",
+      "Cambridge School"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "GIMS"
+    ],
+    "metro": "Aqua Line stations within a short drive.",
+    "connectivity": [
+      "Pari Chowk",
+      "Expressway",
+      "Surajpur"
+    ],
+    "landmarks": [
+      "Surajpur",
+      "Sector parks"
+    ],
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "NSG+Society+Greater+Noida",
+    "slug": "nsg-society",
+    "groupLabel": "Township"
+  },
+  {
+    "name": "Knowledge Park Residential",
+    "group": "township",
+    "headline": "University-belt living with unbeatable rental demand.",
+    "overview": "The residential pockets around Knowledge Park I–V sit amid Greater Noida's biggest cluster of universities and colleges. Independent houses and builder floors here enjoy some of the city's strongest, most consistent rental demand.",
+    "propertyTypes": [
+      "Builder Floors",
+      "Independent Houses",
+      "Society Flats",
+      "Plots"
+    ],
+    "priceBand": "₹1.2 Cr – ₹3.8 Cr",
+    "investmentPotential": "Strong",
+    "investmentNote": "The best pure rental-yield play in Greater Noida, driven by a large student and faculty population.",
+    "lifestyle": "Youthful, café-lined streets and a lively academic buzz.",
+    "schools": [
+      "Sharda University",
+      "Bennett University",
+      "Galgotias University"
+    ],
+    "hospitals": [
+      "Sharda Hospital",
+      "Kailash Hospital",
+      "GIMS"
+    ],
+    "metro": "Knowledge Park II metro station (Aqua Line).",
+    "connectivity": [
+      "Aqua Line metro",
+      "Pari Chowk",
+      "Expressway"
+    ],
+    "landmarks": [
+      "Sharda University",
+      "Gautam Buddha University",
+      "Galgotias University"
+    ],
+    "image": "https://images.unsplash.com/photo-1449844908441-8829872d2607?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Knowledge+Park+Greater+Noida",
+    "slug": "knowledge-park-residential",
+    "groupLabel": "Township"
+  },
+  {
+    "name": "Pari Chowk Belt",
+    "group": "landmark",
+    "headline": "The commercial and civic heart — the most central address in the city.",
+    "overview": "Everything in Greater Noida orients around Pari Chowk: the metro, Ansal Plaza, corporate offices and the GNIDA administration. Residential pockets within the Pari Chowk belt command a premium for their unmatched centrality and connectivity.",
+    "propertyTypes": [
+      "Builder Floors",
+      "Independent Houses",
+      "Commercial",
+      "Plots"
+    ],
+    "priceBand": "₹1.9 Cr – ₹6.5 Cr",
+    "investmentPotential": "Prime",
+    "investmentNote": "Centrality is scarce and permanent — the Pari Chowk premium rarely softens.",
+    "lifestyle": "Retail, dining and civic life on the doorstep, with the metro moments away.",
+    "schools": [
+      "DPS Greater Noida",
+      "Somerville",
+      "GD Goenka"
+    ],
+    "hospitals": [
+      "Kailash Hospital",
+      "Sharda Hospital",
+      "Yatharth Hospital"
+    ],
+    "metro": "Pari Chowk metro station (Aqua Line).",
+    "connectivity": [
+      "Aqua Line metro",
+      "Ansal Plaza",
+      "Expressway",
+      "Yamuna Expressway"
+    ],
+    "landmarks": [
+      "Pari Chowk",
+      "Ansal Plaza",
+      "GNIDA Office",
+      "Gautam Buddha University"
+    ],
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop",
+    "mapQuery": "Pari+Chowk+Greater+Noida",
+    "featured": true,
+    "slug": "pari-chowk-belt",
+    "groupLabel": "Landmark Belt"
+  }
+]

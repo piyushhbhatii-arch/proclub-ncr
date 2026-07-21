@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+/* Class-based dark mode so next-themes `.dark` toggles `dark:` utilities. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * ───────────────────────────────────────────────────────────
+ *  PRO CLUB NCR — LUXURY DESIGN TOKENS
+ *  Palette: warm ivory · charcoal · antique gold · soft beige
+ * ───────────────────────────────────────────────────────────
+ */
+:root {
+  --background: #f7f4ef; /* warm ivory */
+  --surface: #ffffff;
+  --surface-2: #f1ece3; /* soft beige panel */
+  --foreground: #1a1714; /* near-black charcoal */
+  --muted: #6f675d; /* warm grey text */
+  --muted-2: #9a9186;
+  --border: #e4ddd1;
+  --charcoal: #201d19;
+  --beige: #e8e0d5;
+  --gold: #b08d4f; /* antique gold */
+  --gold-soft: #c9a869;
+  --gold-tint: rgba(176, 141, 79, 0.12);
+
+  --radius: 2px;
+  --shadow-soft: 0 10px 40px -18px rgba(32, 29, 25, 0.35);
+  --shadow-lift: 0 30px 70px -30px rgba(32, 29, 25, 0.45);
+}
+
+.dark {
+  --background: #0e0c0a; /* warm black */
+  --surface: #16130f;
+  --surface-2: #1c1813;
+  --foreground: #ede7dd;
+  --muted: #a79f92;
+  --muted-2: #7c7466;
+  --border: #2a251f;
+  --charcoal: #100e0b;
+  --beige: #201c16;
+  --gold: #c9a869;
+  --gold-soft: #d8bd85;
+  --gold-tint: rgba(201, 168, 105, 0.14);
+
+  --shadow-soft: 0 10px 40px -18px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 30px 70px -30px rgba(0, 0, 0, 0.8);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-2: var(--muted-2);
+  --color-border: var(--border);
+  --color-charcoal: var(--charcoal);
+  --color-beige: var(--beige);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --shadow-soft: var(--shadow-soft);
+  --shadow-lift: var(--shadow-lift);
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-shimmer: shimmer 2.2s linear infinite;
+}
+
+/* ── Base ─────────────────────────────────────────────── */
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv01";
+    overflow-x: hidden;
+  }
+  ::selection {
+    background: var(--gold);
+    color: #fff;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  /* Custom cursor is drawn in JS; hide native on fine pointers. */
+  @media (pointer: fine) {
+    .cursor-none-desktop,
+    .cursor-none-desktop * {
+      cursor: none;
+    }
+  }
+}
+
+/* ── Reusable premium utilities ───────────────────────── */
+@layer utilities {
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--gold);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-gradient-gold {
+    background: linear-gradient(120deg, var(--gold) 0%, var(--gold-soft) 55%, var(--gold) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .glass {
+    background: color-mix(in oklab, var(--surface) 65%, transparent);
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid color-mix(in oklab, var(--foreground) 8%, transparent);
+  }
+  .glass-dark {
+    background: rgba(16, 14, 11, 0.55);
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .hairline {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border) 20%, var(--border) 80%, transparent);
+  }
+  .gold-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  /* subtle luxury grain / vignette helpers */
+  .vignette::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(120% 90% at 50% 0%, transparent 55%, rgba(0, 0, 0, 0.35) 100%);
+  }
+  .lift {
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform;
+  }
+  .lift:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lift);
+  }
+  .link-underline {
+    background-image: linear-gradient(var(--gold), var(--gold));
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    padding-bottom: 2px;
+  }
+  .link-underline:hover {
+    background-size: 100% 1px;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* ── Keyframes ────────────────────────────────────────── */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+/* Skeleton shimmer for lazy images */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--surface-2) 25%,
+    color-mix(in oklab, var(--surface-2) 60%, var(--border)) 50%,
+    var(--surface-2) 75%
+  );
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+
+/* Elegant custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in oklab, var(--gold) 55%, var(--border));
+  border-radius: 999px;
+  border: 3px solid var(--background);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

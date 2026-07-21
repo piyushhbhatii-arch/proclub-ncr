@@ -1,0 +1,11 @@
+# Netlify configuration for Pro Club NCR (Next.js).
+# The official Next.js runtime plugin handles SSR, API routes and Netlify Blobs.
+
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
